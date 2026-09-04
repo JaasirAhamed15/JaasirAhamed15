@@ -15,7 +15,7 @@
 
 - 👯 I’m looking to collaborate on **Fullstack Developer**
 
-- 👨‍💻 All of my projects are available at [https://jaasirahamed.vercel.app/](https://jaasirahamed.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://jaasirahamed15.vercel.app/](https://jaasirahamed.vercel.app/)
 - 💼 Internships:
   - Software Developer at **Zed Index**
   - Python Intern at **Btree**
